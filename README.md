@@ -281,3 +281,7 @@ npm run format:check  # check only
 
 A zero-cost demo deploy (Neon + Render + Vercel) is described step by step
 in [`docs/deploy.md`](docs/deploy.md).
+
+## License
+
+Licensed under the Apache License 2.0. See [LICENSE](LICENSE).
